@@ -1,0 +1,58 @@
+# Dependencies and generated output
+node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+.vite/
+.turbo/
+.cache/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+client/.env
+client/.env.*
+!client/.env.example
+server/.env
+server/.env.*
+!server/.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Internal working notes
+.ai/
+.claude/
+.cursor/
+.codex/
+docs/ai/
+PROJECT_MEMORY.md
+PHASE_HISTORY.md
+NEXT_WORK.md
+VALIDATION.md
+AI_NOTES.md
+GEMINI_FIX_README.md
+*scratch*
+*SCRATCH*
+*audit*
+*AUDIT*
